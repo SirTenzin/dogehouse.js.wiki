@@ -1,4 +1,4 @@
-# Classes | API
+# Events | botJoinedRoom
 
 # Functions
 

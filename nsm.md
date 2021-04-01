@@ -1,6 +1,4 @@
-# Classes | API
-
-# Functions
+# Events | newSocketMessage
 
 # Properties
 

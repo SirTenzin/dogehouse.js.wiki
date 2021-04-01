@@ -21,6 +21,12 @@
 - ### [newSocketMessage](nsm)
 - ### [userJoinedRoom](User-Joined-Room)
 
+# Utils
+
+## Constraints
+
+- ### uwu
+
 # About
 
 - ### [GitHub](https://github.com/dogegarden)

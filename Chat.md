@@ -1,4 +1,4 @@
-# Classes | API
+# Classes | Chat
 
 # Functions
 
